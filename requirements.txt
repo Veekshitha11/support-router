@@ -1,0 +1,23 @@
+# Numerical computing
+numpy
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+
+# Data acquisition
+requests
+
+# Notebook environment
+jupyter
+ipykernel
+
+# Utilities
+tqdm
+
+# Testing
+pytest
