@@ -1,0 +1,8 @@
+Quality Check,Count
+Missing values,0
+Empty messages,0
+Exact duplicate rows,0
+Repeated message occurrences,5
+Conflicting training messages,0
+Invalid OOS labels,0
+Invalid supported labels,0
